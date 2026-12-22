@@ -18,15 +18,15 @@ Mark completed questions with `[x]`. The difficulty and original question number
 
 ### Day 1 - String Programming
 
-- [ ] **Q1 (Easy):** Reverse a String. Input: `"Selenium"`; Output: `"muineleS"`
-- [ ] **Q2 (Easy):** Check whether a String is Palindrome. Input: `"madam"`; Output: `Palindrome`
-- [ ] **Q3 (Easy):** Count occurrences of each character. Input: `"automation"`; Output: `a=2, u=1, t=2, o=2, m=1, i=1, n=1`
+- [x] **Q1 (Easy):** Reverse a String. Input: `"Selenium"`; Output: `"muineleS"`
+- [x] **Q2 (Easy):** Check whether a String is Palindrome. Input: `"madam"`; Output: `Palindrome`
+- [x] **Q3 (Easy):** Count occurrences of each character. Input: `"automation"`; Output: `a=2, u=1, t=2, o=2, m=1, i=1, n=1`
 
 ### Day 2 - String Programming
 
-- [ ] **Q4 (Easy):** Find duplicate characters. Input: `"programming"`; Output: `r=2, g=2, m=2`
-- [ ] **Q5 (Easy):** Find the first repeating character. Input: `"programming"`; Output: `r`
-- [ ] **Q6 (Easy):** Remove duplicate characters. Input: `"programming"`; Output: `"progamin"`
+- [x] **Q4 (Easy):** Find duplicate characters. Input: `"programming"`; Output: `r=2, g=2, m=2`
+- [x] **Q5 (Easy):** Find the first repeating character. Input: `"programming"`; Output: `r`
+- [x] **Q6 (Easy):** Remove duplicate characters. Input: `"programming"`; Output: `"progamin"`
 
 ### Day 3 - String Programming
 
@@ -168,13 +168,13 @@ Mark completed questions with `[x]`. The difficulty and original question number
 
 ### Overall
 
-- [ ] 0/70 completed
+- [ ] 6/70 completed
 
 ### Section Progress
 
 | Section | Questions | Target |
 |---|---:|---:|
-| String Programming | 15 | 15/15 |
+| String Programming | 15 | 6/15 |
 | Array Programming | 15 | 15/15 |
 | Number Programming | 10 | 10/10 |
 | Java Collections | 10 | 10/10 |
